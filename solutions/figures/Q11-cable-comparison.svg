@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+  <rect width="760" height="250" fill="#fff"/>
+  <rect x="40" y="45" width="320" height="160" rx="12" fill="#e3f2fd" stroke="#1565c0" stroke-width="4"/>
+  <text x="200" y="85" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="24" fill="#1565c0">Straight-Through</text>
+  <text x="200" y="125" text-anchor="middle" font-family="Arial" font-size="22">T568B ---- T568B</text>
+  <text x="200" y="160" text-anchor="middle" font-family="Arial" font-size="20">PC to switch</text>
+  <rect x="400" y="45" width="320" height="160" rx="12" fill="#fff3e0" stroke="#ef6c00" stroke-width="4"/>
+  <text x="560" y="85" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="24" fill="#ef6c00">Crossover</text>
+  <text x="560" y="125" text-anchor="middle" font-family="Arial" font-size="22">T568A ---- T568B</text>
+  <text x="560" y="160" text-anchor="middle" font-family="Arial" font-size="20">PC to PC</text>
+</svg>

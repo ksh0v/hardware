@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+  <rect width="760" height="250" fill="#fff"/>
+  <g font-family="Arial" text-anchor="middle">
+    <rect x="50" y="75" width="160" height="100" rx="12" fill="#263238" stroke="#000" stroke-width="4"/>
+    <text x="130" y="130" fill="#fff" font-size="21">Socket</text>
+    <line x1="210" y1="125" x2="300" y2="125" stroke="#ef6c00" stroke-width="8"/>
+    <polygon points="300,125 270,108 270,142" fill="#ef6c00"/>
+    <rect x="330" y="70" width="150" height="110" rx="15" fill="#90caf9" stroke="#1565c0" stroke-width="4"/>
+    <text x="405" y="118" font-size="22" fill="#0d47a1">CPU</text>
+    <text x="405" y="145" font-size="18" fill="#0d47a1">Align triangle</text>
+    <line x1="480" y1="125" x2="570" y2="125" stroke="#ef6c00" stroke-width="8"/>
+    <polygon points="570,125 540,108 540,142" fill="#ef6c00"/>
+    <rect x="600" y="60" width="120" height="130" rx="12" fill="#424242" stroke="#000" stroke-width="4"/>
+    <rect x="615" y="75" width="90" height="100" rx="8" fill="#90a4ae"/>
+    <text x="660" y="220" font-size="18">Cooler</text>
+  </g>
+</svg>

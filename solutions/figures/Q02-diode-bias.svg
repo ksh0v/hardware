@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+  <rect width="760" height="250" fill="#fff"/>
+  <text x="190" y="35" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="24" fill="#1565c0">Forward Bias</text>
+  <line x1="70" y1="125" x2="310" y2="125" stroke="#333" stroke-width="5"/>
+  <polygon points="180,85 180,165 235,125" fill="#e53935" stroke="#333" stroke-width="3"/>
+  <line x1="235" y1="85" x2="235" y2="165" stroke="#333" stroke-width="5"/>
+  <text x="70" y="112" font-family="Arial" font-size="22" fill="#c62828">+</text>
+  <text x="290" y="112" font-family="Arial" font-size="22" fill="#1565c0">-</text>
+  <text x="570" y="35" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="24" fill="#1565c0">Reverse Bias</text>
+  <line x1="450" y1="125" x2="690" y2="125" stroke="#333" stroke-width="5"/>
+  <polygon points="560,85 560,165 615,125" fill="#e53935" stroke="#333" stroke-width="3"/>
+  <line x1="615" y1="85" x2="615" y2="165" stroke="#333" stroke-width="5"/>
+  <text x="450" y="112" font-family="Arial" font-size="22" fill="#1565c0">-</text>
+  <text x="670" y="112" font-family="Arial" font-size="22" fill="#c62828">+</text>
+  <text x="190" y="205" text-anchor="middle" font-family="Arial" font-size="21" fill="#2e7d32">Current flows</text>
+  <text x="570" y="205" text-anchor="middle" font-family="Arial" font-size="21" fill="#c62828">Very little leakage current</text>
+</svg>
